@@ -1,0 +1,107 @@
+{
+  "title": "CNAPP Dashboard",
+  "breadcrumb": ["Home", "Dashboard V2"],
+  "categories": [
+    {
+      "id": "cspm",
+      "name": "CSPM Executive Dashboard",
+      "tabLabel": "CSPM",
+      "widgetIds": ["cloud-accounts", "cloud-account-risk"],
+      "availableWidgetIds": ["cloud-accounts", "cloud-account-risk"]
+    },
+    {
+      "id": "cwpp",
+      "name": "CWPP Dashboard",
+      "tabLabel": "CWPP",
+      "widgetIds": ["top-namespace-alerts", "workload-alerts"],
+      "availableWidgetIds": ["top-namespace-alerts", "workload-alerts"]
+    },
+    {
+      "id": "registry-scan",
+      "name": "Registry Scan",
+      "tabLabel": "Image",
+      "widgetIds": ["image-risk-assessment", "image-security-issues"],
+      "availableWidgetIds": ["image-risk-assessment", "image-security-issues"]
+    },
+    {
+      "id": "ticket",
+      "name": "Ticket",
+      "tabLabel": "Ticket",
+      "widgetIds": [],
+      "availableWidgetIds": []
+    }
+  ],
+  "widgets": {
+    "cloud-accounts": {
+      "id": "cloud-accounts",
+      "name": "Cloud Accounts",
+      "type": "donut",
+      "text": "Overview of connected and unconnected cloud accounts.",
+      "data": {
+        "totalLabel": "Total",
+        "segments": [
+          { "label": "Connected", "value": 2, "color": "#5578FF" },
+          { "label": "Not Connected", "value": 2, "color": "#E1EBFF" }
+        ]
+      }
+    },
+    "cloud-account-risk": {
+      "id": "cloud-account-risk",
+      "name": "Cloud Account Risk Assessment",
+      "type": "donut",
+      "text": "Risk breakdown across cloud accounts.",
+      "data": {
+        "totalLabel": "Total",
+        "segments": [
+          { "label": "Failed", "value": 1689, "color": "#B9281D" },
+          { "label": "Warning", "value": 681, "color": "#FAD02C" },
+          { "label": "Not available", "value": 36, "color": "#C8CED4" },
+          { "label": "Passed", "value": 7253, "color": "#19A55A" }
+        ]
+      }
+    },
+    "top-namespace-alerts": {
+      "id": "top-namespace-alerts",
+      "name": "Top 5 Namespace Specific Alerts",
+      "type": "empty",
+      "text": "No Graph data available!",
+      "data": null
+    },
+    "workload-alerts": {
+      "id": "workload-alerts",
+      "name": "Workload Alerts",
+      "type": "empty",
+      "text": "No Graph data available!",
+      "data": null
+    },
+    "image-risk-assessment": {
+      "id": "image-risk-assessment",
+      "name": "Image Risk Assessment",
+      "type": "bar",
+      "text": "Vulnerability breakdown across scanned images.",
+      "data": {
+        "totalLabel": "Total Vulnerabilities",
+        "segments": [
+          { "label": "Critical", "value": 9, "color": "#6E0F0A" },
+          { "label": "High", "value": 150, "color": "#C8281D" },
+          { "label": "Medium", "value": 600, "color": "#EA8A2B" },
+          { "label": "Low", "value": 500, "color": "#F3C63B" },
+          { "label": "Unknown", "value": 211, "color": "#C5CCD3" }
+        ]
+      }
+    },
+    "image-security-issues": {
+      "id": "image-security-issues",
+      "name": "Image Security Issues",
+      "type": "bar",
+      "text": "Security issues found in container images.",
+      "data": {
+        "totalLabel": "Total Images",
+        "segments": [
+          { "label": "Critical", "value": 2, "color": "#6E0F0A" },
+          { "label": "High", "value": 2, "color": "#C8281D" }
+        ]
+      }
+    }
+  }
+}
